@@ -26,3 +26,32 @@
 | [**faultline**](https://github.com/MechStudents2029/faultline) | CLI for USGS significant earthquakes. It filters by magnitude, depth, place, and time, prints JSON or a table, and is tested fully offline in CI. | TypeScript, Node.js | Repo |
 
 Also: [throttlekit](https://github.com/MechStudents2029/throttlekit) (token bucket and sliding-window rate limiting) · [cacheline](https://github.com/MechStudents2029/cacheline) (cache with singleflight and stampede protection) · [AIML](https://github.com/MechStudents2029/AIML) (ML algorithms from scratch in NumPy)
+
+## Building next
+
+ML from first principles, plus applied ML on free public data. Every repo explains the math and ships with tests, CI, and a demo.
+
+| Project | Focus | Status |
+| --- | --- | --- |
+| **optimizer-arena** | Gradient-descent optimizers compared side by side on loss surfaces | 🚧 In progress |
+| **bearing-fault** | Predictive maintenance: spot failing bearings from vibration signals | Coming soon |
+| **grid-load-forecast** | Forecast NYC electricity demand from public grid and weather data | Coming soon |
+| **tiny-transformer** | A transformer built from scratch | Coming soon |
+| **ts-impute** | Missing-value imputation for time series | Coming soon |
+| **citibike-demand** | Predict which Citi Bike stations will run empty or full | Coming soon |
+| **leaf-doctor** | Plant disease classifier that runs in a phone's browser | Coming soon |
+| **nyc-311-triage** | Route NYC 311 complaints to the right agency | Coming soon |
+| **rl-gridworld** | A small reinforcement learning agent | Coming soon |
+
+## Tech stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
