@@ -55,3 +55,18 @@ ML from first principles, plus applied ML on free public data. Every repo explai
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+
+## GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MechStudents2029&show_icons=true&hide_border=true&theme=transparent" alt="Adam's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MechStudents2029&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=MechStudents2029&hide_border=true&theme=transparent" alt="GitHub streak" />
+</p>
+
+## Contact
+
+[![GitHub](https://img.shields.io/badge/GitHub-MechStudents2029-181717?style=flat-square&logo=github)](https://github.com/MechStudents2029)
