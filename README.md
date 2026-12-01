@@ -34,7 +34,7 @@ ML from first principles, plus applied ML on free public data. Every repo explai
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [**bearing-fault**](https://github.com/MechStudents2029/bearing-fault) | Predictive maintenance: spot failing bearings from vibration signals (FFT, envelope spectrum, kurtosis on the CWRU dataset) | In progress |
+| [**bearing-fault**](https://github.com/MechStudents2029/bearing-fault) | Predictive maintenance: spot failing bearings from vibration signals (FFT, envelope spectrum, kurtosis on the CWRU dataset); random forest vs 1-D CNN tested on held-out bearings | In progress |
 | **grid-load-forecast** | Forecast NYC electricity demand from public grid and weather data | Coming soon |
 | **tiny-transformer** | A transformer built from scratch | Coming soon |
 | **ts-impute** | Missing-value imputation for time series | Coming soon |
