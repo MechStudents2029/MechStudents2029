@@ -35,7 +35,7 @@ ML from first principles, plus applied ML on free public data. Every repo explai
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [**numpy-net**](https://github.com/MechStudents2029/numpy-net) | Neural network from scratch in NumPy with hand-derived backprop and gradient checks; MLP hits 97.98% test accuracy on MNIST (CPU, 12 s) | In progress |
+| [**numpy-net**](https://github.com/MechStudents2029/numpy-net) | Neural network from scratch in NumPy with hand-derived backprop and gradient checks, plus L2 weight decay, dropout and early stopping; a 784-256-128-10 MLP reaches 98.41% MNIST test accuracy (3-seed mean, CPU) with L2, which cuts test loss ~30% vs no regularisation | In progress |
 | **grid-load-forecast** | Forecast NYC electricity demand from public grid and weather data | Coming soon |
 | **tiny-transformer** | A transformer built from scratch | Coming soon |
 | **ts-impute** | Missing-value imputation for time series | Coming soon |
