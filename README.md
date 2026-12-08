@@ -36,7 +36,7 @@ ML from first principles, plus applied ML on free public data. Every repo explai
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [**grid-load-forecast**](https://github.com/MechStudents2029/grid-load-forecast) | Forecast NYC hourly electricity demand from public NYISO load and Open-Meteo weather data | In progress: Day 1 baselines (seasonal naive + degree-hour linear regression, 6.17% test MAPE) |
+| [**grid-load-forecast**](https://github.com/MechStudents2029/grid-load-forecast) | Forecast NYC hourly electricity demand from public NYISO load and Open-Meteo weather data | In progress: Day 2 gradient boosting with lagged load, weather and a holiday calendar, 2.11% day-ahead MAPE in a rolling-origin backtest (Day 1 baselines: 6.17–6.19%) |
 | **tiny-transformer** | A transformer built from scratch | Coming soon |
 | **ts-impute** | Missing-value imputation for time series | Coming soon |
 | **citibike-demand** | Predict which Citi Bike stations will run empty or full | Coming soon |
