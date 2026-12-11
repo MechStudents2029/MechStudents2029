@@ -37,7 +37,7 @@ ML from first principles, plus applied ML on free public data. Every repo explai
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| **tiny-transformer** | A transformer built from scratch | Coming soon |
+| [**tiny-transformer**](https://github.com/MechStudents2029/tiny-transformer) | Decoder-only transformer from scratch in NumPy, with hand-derived backprop for attention, layer norm and every other layer, all gradient-checked | In progress: Day 1 model + Tiny Shakespeare run (val loss 1.73 nats/char vs. 2.48 for a bigram baseline) |
 | **ts-impute** | Missing-value imputation for time series | Coming soon |
 | **citibike-demand** | Predict which Citi Bike stations will run empty or full | Coming soon |
 | **leaf-doctor** | Plant disease classifier that runs in a phone's browser | Coming soon |
