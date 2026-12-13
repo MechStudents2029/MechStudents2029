@@ -37,7 +37,7 @@ ML from first principles, plus applied ML on free public data. Every repo explai
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [**tiny-transformer**](https://github.com/MechStudents2029/tiny-transformer) | Decoder-only transformer from scratch in NumPy, with hand-derived backprop for attention, layer norm and every other layer, all gradient-checked | In progress: Day 2 adds temperature/top-k/top-p sampling and a 217 KB checkpoint; 10k-step CPU run reaches val loss 1.60 nats/char (Day 1: 1.73, bigram: 2.48) |
+| [**tiny-transformer**](https://github.com/MechStudents2029/tiny-transformer) | Decoder-only transformer from scratch in NumPy, with hand-derived backprop for attention, layer norm and every other layer, all gradient-checked | In progress: Day 3 exports per-head attention maps (JSON + heatmaps) and measures every head on validation text: one head puts 0.89 of its weight on the previous character, another 0.65 two characters back; Day 2 checkpoint reaches val loss 1.60 nats/char (bigram: 2.48) |
 | **ts-impute** | Missing-value imputation for time series | Coming soon |
 | **citibike-demand** | Predict which Citi Bike stations will run empty or full | Coming soon |
 | **leaf-doctor** | Plant disease classifier that runs in a phone's browser | Coming soon |
