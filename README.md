@@ -38,7 +38,7 @@ ML from first principles, plus applied ML on free public data. Every repo explai
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [**ts-impute**](https://github.com/MechStudents2029/ts-impute) | Missing-value imputation for time series, benchmarked by hiding real gaps in sensor data | In progress: Day 1 baselines + gap-masking benchmark on Beijing PM2.5; linear interpolation beats a from-scratch cubic spline on long gaps (72 h MAE 57.8 vs 196.1 µg/m³) |
+| [**ts-impute**](https://github.com/MechStudents2029/ts-impute) | Missing-value imputation for time series, benchmarked by hiding real gaps in sensor data | In progress: Day 1 baselines + gap-masking benchmark on Beijing PM2.5. Day 2: from-scratch Kalman filter + RTS smoother with ML-fitted variances; a level + 24 h seasonal state-space model cuts 72 h temperature-gap MAE to 2.37 °C (best baseline 3.08) |
 | **citibike-demand** | Predict which Citi Bike stations will run empty or full | Coming soon |
 | **leaf-doctor** | Plant disease classifier that runs in a phone's browser | Coming soon |
 | **nyc-311-triage** | Route NYC 311 complaints to the right agency | Coming soon |
