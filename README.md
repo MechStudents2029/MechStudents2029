@@ -39,7 +39,7 @@ ML from first principles, plus applied ML on free public data. Every repo explai
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| **citibike-demand** | Predict which Citi Bike stations will run empty or full | Coming soon |
+| **[citibike-demand](https://github.com/MechStudents2029/citibike-demand)** | Predict which Citi Bike stations will run empty or full | In progress |
 | **leaf-doctor** | Plant disease classifier that runs in a phone's browser | Coming soon |
 | **nyc-311-triage** | Route NYC 311 complaints to the right agency | Coming soon |
 | **rl-gridworld** | A small reinforcement learning agent | Coming soon |
