@@ -30,19 +30,22 @@
 | [**Cal-AI**](https://github.com/MechStudents2029/Cal-AI) | Snap a photo of a meal and get calories and macros back. A vision model names the food and amounts, then a nutrition database supplies the numbers. | Python, FastAPI | [Code](https://github.com/MechStudents2029/Cal-AI) |
 | [**relaykit**](https://github.com/MechStudents2029/relaykit) | Job relay with Redis Streams, retries, a dead-letter queue, circuit breakers, an OpenAPI HTTP API, and Prometheus-style metrics. | TypeScript, Redis, Docker | [Code](https://github.com/MechStudents2029/relaykit) |
 | [**faultline**](https://github.com/MechStudents2029/faultline) | CLI for USGS significant earthquakes. It filters by magnitude, depth, place, and time, prints JSON or a table, and is tested fully offline in CI. | TypeScript, Node.js | [Code](https://github.com/MechStudents2029/faultline) |
+| [**citibike-demand**](https://github.com/MechStudents2029/citibike-demand) | Forecasts which of New York's 150 busiest Citi Bike stations will drain or fill in the next hour, built from 8.8M real trips. Gradient boosting with calibrated risk and conformal intervals, scored on two held-out weeks. The live map replays each forecast against what happened and shows how many stops a top-K dispatch would get right. | Python, scikit-learn, pandas, TypeScript, Canvas, Vite | [Live demo](https://citibike-demand.vercel.app) · [Code](https://github.com/MechStudents2029/citibike-demand) |
 
 Also: [throttlekit](https://github.com/MechStudents2029/throttlekit) (token bucket and sliding-window rate limiting) · [cacheline](https://github.com/MechStudents2029/cacheline) (cache with singleflight and stampede protection) · [AIML](https://github.com/MechStudents2029/AIML) (ML algorithms from scratch in NumPy)
 
 ## Building next
 
-ML from first principles, plus applied ML on free public data. Every repo explains the math and ships with tests, CI, and a demo.
+A run of frontend design projects. Each one will ship with tests, CI and a live demo.
 
-| Project | Focus | Status |
-| --- | --- | --- |
-| **[citibike-demand](https://github.com/MechStudents2029/citibike-demand)** | Predict which Citi Bike stations will run empty or full | In progress |
-| **leaf-doctor** | Plant disease classifier that runs in a phone's browser | Coming soon |
-| **nyc-311-triage** | Route NYC 311 complaints to the right agency | Coming soon |
-| **rl-gridworld** | A small reinforcement learning agent | Coming soon |
+| Project | Focus |
+| --- | --- |
+| **motion-lab** | Spring and easing playground with live curves and copy-ready code |
+| **palette-studio** | Perceptual color palettes with contrast and color-blindness checks |
+| **type-foundry** | Font pairing and fluid type scales, previewed on real layouts |
+| **shader-canvas** | GLSL fragment shaders you can edit and tune in the browser |
+| **spatial-board** | Infinite canvas with smooth pan, zoom and snapping |
+| **bento-craft** | Drag-and-drop bento grid builder that exports clean CSS |
 
 ## Tech stack
 
