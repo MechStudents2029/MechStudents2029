@@ -41,7 +41,7 @@ A run of frontend design projects. Each one will ship with tests, CI and a live 
 
 | Project | Focus |
 | --- | --- |
-| **palette-studio** | Perceptual color palettes with contrast and color-blindness checks |
+| [**palette-studio**](https://github.com/MechStudents2029/palette-studio) | Perceptual color palettes with contrast and color-blindness checks. *In progress: Day 1 done, with from-scratch OKLCH/OKLab math, CSS Color 4 gamut mapping, WCAG and APCA contrast, 11-step tonal ramps and the studio UI* |
 | **type-foundry** | Font pairing and fluid type scales, previewed on real layouts |
 | **shader-canvas** | GLSL fragment shaders you can edit and tune in the browser |
 | **spatial-board** | Infinite canvas with smooth pan, zoom and snapping |
