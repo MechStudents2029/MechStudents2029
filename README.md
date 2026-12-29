@@ -41,7 +41,7 @@ A run of frontend design projects. Each one will ship with tests, CI and a live 
 
 | Project | Focus |
 | --- | --- |
-| [**palette-studio**](https://github.com/MechStudents2029/palette-studio) | Perceptual color palettes with contrast and color-blindness checks. *In progress: Day 2 done (v0.2.0) — Machado 2009 CVD simulation in linear sRGB, side-by-side light/dark editorial preview, hover swatch inspector and keyboard ergonomics* |
+| [**palette-studio**](https://github.com/MechStudents2029/palette-studio) | Perceptual color palettes with contrast and color-blindness checks. *In progress: Day 3 done (v0.3.0) — CSS and Tailwind token export, color input parsing, and keyboard and screen-reader accessibility polish* |
 | **type-foundry** | Font pairing and fluid type scales, previewed on real layouts |
 | **shader-canvas** | GLSL fragment shaders you can edit and tune in the browser |
 | **spatial-board** | Infinite canvas with smooth pan, zoom and snapping |
