@@ -32,6 +32,7 @@
 | [**faultline**](https://github.com/MechStudents2029/faultline) | CLI for USGS significant earthquakes. It filters by magnitude, depth, place, and time, prints JSON or a table, and is tested fully offline in CI. | TypeScript, Node.js | [Code](https://github.com/MechStudents2029/faultline) |
 | [**citibike-demand**](https://github.com/MechStudents2029/citibike-demand) | Forecasts which of New York's 150 busiest Citi Bike stations will drain or fill in the next hour, built from 8.8M real trips. Gradient boosting with calibrated risk and conformal intervals, scored on two held-out weeks. The live map replays each forecast against what happened and shows how many stops a top-K dispatch would get right. | Python, scikit-learn, pandas, TypeScript, Canvas, Vite | [Live demo](https://citibike-demand.vercel.app) · [Code](https://github.com/MechStudents2029/citibike-demand) |
 | [**motion-lab**](https://github.com/MechStudents2029/motion-lab) | Spring physics studio built on a closed-form solver. Tune a spring, throw it, morph layouts with it, or race it against a cubic-bezier, then export it to CSS, WAAPI, SwiftUI, Jetpack Compose or Motion. CSS keyframes stay within 0.2% of the exact curve for all eight presets. No animation libraries. | TypeScript, React, Vite, Vitest | [Live demo](https://motion-lab-pi-liard.vercel.app) · [Code](https://github.com/MechStudents2029/motion-lab) |
+| [**palette-studio**](https://github.com/MechStudents2029/palette-studio) | Perceptual color studio built on OKLCH. Generate tonal ramps, check WCAG and APCA contrast, simulate color vision deficiency, explore and share curated palettes, and export CSS or Tailwind tokens. | TypeScript, React, Vite, Vitest | [Live demo](https://palette-studio-swart.vercel.app) · [Code](https://github.com/MechStudents2029/palette-studio) |
 
 Also: [throttlekit](https://github.com/MechStudents2029/throttlekit) (token bucket and sliding-window rate limiting) · [cacheline](https://github.com/MechStudents2029/cacheline) (cache with singleflight and stampede protection) · [AIML](https://github.com/MechStudents2029/AIML) (ML algorithms from scratch in NumPy)
 
@@ -41,8 +42,7 @@ A run of frontend design projects. Each one will ship with tests, CI and a live 
 
 | Project | Focus |
 | --- | --- |
-| [**palette-studio**](https://github.com/MechStudents2029/palette-studio) | Perceptual color palettes with contrast and color-blindness checks. *In progress: Day 3 done (v0.3.0) — CSS and Tailwind token export, color input parsing, and keyboard and screen-reader accessibility polish* |
-| **type-foundry** | Font pairing and fluid type scales, previewed on real layouts |
+| **type-foundry** | Font pairing and fluid type scales, previewed on real layouts. *Next up* |
 | **shader-canvas** | GLSL fragment shaders you can edit and tune in the browser |
 | **spatial-board** | Infinite canvas with smooth pan, zoom and snapping |
 | **bento-craft** | Drag-and-drop bento grid builder that exports clean CSS |
