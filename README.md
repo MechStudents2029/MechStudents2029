@@ -42,7 +42,7 @@ A run of frontend design projects. Each one will ship with tests, CI and a live 
 
 | Project | Focus |
 | --- | --- |
-| [**type-foundry**](https://github.com/MechStudents2029/type-foundry) | Font pairing and fluid type scales, previewed on real layouts. *In progress — Day 1 shipped* |
+| [**type-foundry**](https://github.com/MechStudents2029/type-foundry) | Fluid type scales, variable-font controls and animated editorial layouts with a baseline grid. *In progress — Day 2 shipped (v0.2.0)* |
 | **shader-canvas** | GLSL fragment shaders you can edit and tune in the browser |
 | **spatial-board** | Infinite canvas with smooth pan, zoom and snapping |
 | **bento-craft** | Drag-and-drop bento grid builder that exports clean CSS |
